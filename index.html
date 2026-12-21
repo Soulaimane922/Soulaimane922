@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soulaïmane Abaid | Portfolio BTS SIO SISR</title>
+<meta name="description" content="Portfolio de Soulaïmane Abaid, étudiant en première année de BTS SIO option SISR : systèmes, réseaux et virtualisation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f3f5f4;--panel:#fff;--ink:#0e1a1f;--muted:#55646a;--line:#cfd8d6;--teal:#0b6e6e;--amber:#c27d1e;--slate:#52667a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1rem/1.65 Figtree,system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",Figtree,system-ui,sans-serif;margin:0;line-height:1.1}
+a{color:var(--teal)}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.wrap{max-width:1020px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:5;background:rgba(243,245,244,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 24px;padding-top:14px;padding-bottom:14px}
+.brand{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;color:var(--ink);text-decoration:none;font-size:1.1rem}
+nav{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:.93rem;font-weight:500}
+nav a{color:var(--muted);text-decoration:none}
+nav a:hover{color:var(--teal)}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center;padding:64px 0 40px}
+h1{font-size:clamp(2.6rem,7vw,4.6rem);font-weight:700;letter-spacing:-.025em}
+.role{font-size:1.3rem;margin:18px 0 10px;font-family:"Bricolage Grotesque",sans-serif;font-weight:500}
+.hero p{max-width:46ch;color:var(--muted);margin:0 0 10px}
+.hero p.role{color:var(--ink)}
+.search{display:inline-block;margin-top:6px;padding:6px 12px;border-left:4px solid var(--amber);background:var(--panel);font-weight:600;color:var(--ink)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{display:inline-block;padding:11px 20px;border-radius:6px;border:2px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:600}
+.btn.main{background:var(--ink);color:#fff}
+.btn:hover{border-color:var(--teal);color:var(--teal)}
+.btn.main:hover{background:var(--teal);color:#fff}
+.topo{width:100%;height:auto}
+.topo text{font:600 11px Figtree,sans-serif;fill:var(--ink)}
+.topo .sm{font-weight:500;fill:var(--muted);font-size:10px}
+section{padding:54px 0 8px}
+h2{font-size:clamp(1.7rem,4vw,2.3rem);letter-spacing:-.015em;margin-bottom:26px}
+h3{font-size:1.12rem}
+dl.skills{display:grid;grid-template-columns:170px 1fr;margin:0;border-top:2px solid var(--ink)}
+.skills dt,.skills dd{padding:13px 0;border-bottom:1px solid var(--line);margin:0}
+.skills dt{font-family:"Bricolage Grotesque",sans-serif;font-weight:700}
+.skills dd{color:var(--muted)}
+.tl{margin:0;padding:0 0 0 26px;list-style:none;border-left:2px solid var(--ink)}
+.tl>li{position:relative;padding:0 0 30px}
+.tl>li::before{content:"";position:absolute;left:-34px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--paper);border:3px solid var(--teal)}
+.tl>li:last-child{padding-bottom:6px}
+.when{font-weight:600;color:var(--teal);font-size:.95rem}
+.tl h3{margin:2px 0 2px}
+.tl .kind{color:var(--muted);margin:0 0 8px}
+.tl ul{margin:0;padding-left:18px}
+.tl ul li{margin:3px 0}
+.cols,.docs{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--teal);border-radius:6px;padding:20px 22px}
+.card.alt{border-top-color:var(--amber)}
+.card p{margin:6px 0 0;color:var(--muted)}
+.card .tag{font-weight:600;color:var(--ink)}
+.doc{background:var(--ink);color:#fff;border-radius:6px;padding:22px}
+.doc h3{margin-bottom:4px}
+.doc p{margin:0 0 16px;color:#b9c6ca}
+.doc a{color:#fff;font-weight:600;margin-right:18px}
+.doc a:hover{color:#f0b35a}
+.doc a:focus-visible{outline-color:#f0b35a}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.contact div{border-left:4px solid var(--teal);padding:2px 0 2px 16px}
+.contact span{display:block;color:var(--muted);font-size:.92rem}
+.contact a,.contact b{font-weight:600;font-size:1.05rem;word-break:break-word}
+.contact b{color:var(--ink)}
+footer{margin-top:64px;padding:24px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.92rem}
+.pkt{fill:var(--amber)}
+@media (prefers-reduced-motion:reduce){.pkt{display:none}html{scroll-behavior:auto}}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:40px}.topo{max-width:380px}dl.skills{grid-template-columns:1fr}.skills dt{border-bottom:0;padding-bottom:0}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top">Soulaïmane Abaid</a>
+    <nav aria-label="Navigation principale">
+      <a href="#competences">Compétences</a>
+      <a href="#experiences">Expériences</a>
+      <a href="#formation">Formation</a>
+      <a href="#documents">Documents</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="top">
+
+<div class="hero">
+  <div>
+    <h1>Soulaïmane Abaid</h1>
+    <p class="role">Étudiant en BTS SIO, option SISR</p>
+    <p>Première année de BTS Services Informatiques aux Organisations au lycée Léonard de Vinci, à Melun. Je travaille sur les systèmes, les réseaux et la virtualisation.</p>
+    <span class="search">Recherche un stage du 10 mai au 25 juin 2027</span>
+    <div class="btns">
+      <a class="btn main" href="CV_Soulaimane_Abaid.pdf" target="_blank" rel="noopener">Voir mon CV</a>
+      <a class="btn" href="#contact">Me contacter</a>
+    </div>
+  </div>
+  <svg class="topo" viewBox="0 0 360 320" role="img" aria-label="Schéma réseau : un routeur, un switch et trois machines sur des VLAN différents">
+    <g fill="none" stroke="#0e1a1f" stroke-width="2">
+      <path d="M180 60 V135"/>
+      <path d="M180 135 L70 250"/><path d="M180 135 V250"/><path d="M180 135 L290 250"/>
+    </g>
+    <rect x="130" y="22" width="100" height="38" rx="6" fill="#0e1a1f"/>
+    <text x="180" y="46" text-anchor="middle" style="fill:#fff">Routeur</text>
+    <rect x="130" y="135" width="100" height="38" rx="6" fill="#fff" stroke="#0e1a1f" stroke-width="2"/>
+    <text x="180" y="159" text-anchor="middle">Switch Cisco</text>
+    <rect x="20" y="250" width="100" height="38" rx="6" fill="#fff" stroke="#0b6e6e" stroke-width="3"/>
+    <text x="70" y="273" text-anchor="middle">Poste</text>
+    <text x="70" y="305" text-anchor="middle" class="sm">VLAN 10</text>
+    <rect x="130" y="250" width="100" height="38" rx="6" fill="#fff" stroke="#c27d1e" stroke-width="3"/>
+    <text x="180" y="273" text-anchor="middle">Serveur Linux</text>
+    <text x="180" y="305" text-anchor="middle" class="sm">VLAN 20</text>
+    <rect x="240" y="250" width="100" height="38" rx="6" fill="#fff" stroke="#52667a" stroke-width="3"/>
+    <text x="290" y="273" text-anchor="middle">Raspberry Pi</text>
+    <text x="290" y="305" text-anchor="middle" class="sm">VLAN 30</text>
+    <circle class="pkt" r="5"><animateMotion dur="3.2s" repeatCount="indefinite" path="M180 60 V135 V250"/></circle>
+  </svg>
+</div>
+
+<section id="competences">
+  <h2>Compétences techniques</h2>
+  <dl class="skills">
+    <dt>Systèmes</dt><dd>Installation d’OS : Windows, Linux (Ubuntu)</dd>
+    <dt>Virtualisation</dt><dd>VirtualBox, Docker, Proxmox</dd>
+    <dt>Réseaux</dt><dd>Cisco : VLAN par port, routage inter-VLAN, trunk, routage statique. Câblage RJ45, DHCP et DNS (côté client), sauvegarde de configuration par TFTP.</dd>
+    <dt>Sécurité</dt><dd>Active Directory et droits NTFS, sécurisation des usages sous Linux, accès à distance par SSH.</dd>
+    <dt>Gestion</dt><dd>Gestion de parc avec GLPI, gestion de support avec ITIL.</dd>
+    <dt>Développement</dt><dd>HTML/CSS, Bootstrap, SQL, PHP.</dd>
+    <dt>Électronique</dt><dd>Raspberry Pi, Arduino, ESP32.</dd>
+    <dt>Outils</dt><dd>Cisco Packet Tracer, Microsoft Visio, suite bureautique.</dd>
+  </dl>
+</section>
+
+<section id="experiences">
+  <h2>Expériences professionnelles</h2>
+  <ol class="tl">
+    <li>
+      <span class="when">2026 · 6 semaines</span>
+      <h3>SosTech, Paris</h3>
+      <p class="kind">Stage de première année de BTS CIEL</p>
+      <ul>
+        <li>Gestion du parc informatique avec l’agent GLPI.</li>
+        <li>Réparation d’ordinateurs et du BIOS sur différents PC.</li>
+        <li>Création d’un programme, sous Linux et Windows, qui installe toutes les applications en arrière-plan.</li>
+      </ul>
+    </li>
+    <li>
+      <span class="when">2025 · 6 semaines</span>
+      <h3>Linux-Man, La Garenne-Colombes</h3>
+      <p class="kind">Stage de Terminale Bac Pro</p>
+      <ul>
+        <li>Installation de Linux dans une machine virtuelle, avec une clé SSH.</li>
+        <li>Développement de l’environnement Vagrant avec une VM et sécurisation des interfaces d’entreprises, projet de l’entreprise en collaboration avec BNP Paribas.</li>
+      </ul>
+    </li>
+    <li>
+      <span class="when">2024 · 4 semaines</span>
+      <h3>Mersen France, Gennevilliers</h3>
+      <p class="kind">Stage de Première Bac Pro</p>
+      <ul>
+        <li>Câblage et installation de réseaux RJ45.</li>
+        <li>Découverte des réseaux avec Cisco Packet Tracer, puis sur de vrais switchs et routeurs.</li>
+      </ul>
+    </li>
+    <li>
+      <span class="when">2023 · 2 semaines</span>
+      <h3>Mersen France, Gennevilliers</h3>
+      <p class="kind">Stage de Seconde Bac Pro</p>
+      <ul>
+        <li>Schématisation de l’architecture réseau avec Microsoft Visio.</li>
+        <li>Identification des connexions RJ45 dans l’entreprise.</li>
+      </ul>
+    </li>
+  </ol>
+</section>
+
+<section id="formation">
+  <h2>Formation et diplôme</h2>
+  <div class="cols">
+    <div class="card">
+      <h3>BTS SIO, option SISR</h3>
+      <p class="tag">1ère année, en cours</p>
+      <p>Lycée Léonard de Vinci, Melun</p>
+    </div>
+    <div class="card">
+      <h3>BTS CIEL</h3>
+      <p class="tag">1ère année</p>
+    </div>
+    <div class="card alt">
+      <h3>Bac Pro Système Numérique, option RISC</h3>
+      <p class="tag">Diplôme obtenu en 2025 · 2023-2025</p>
+      <p>Lycée La Tournelle, La Garenne-Colombes</p>
+    </div>
+  </div>
+</section>
+
+<section id="documents">
+  <h2>Documents</h2>
+  <div class="docs">
+    <div class="doc">
+      <h3>Curriculum vitae</h3>
+      <p>Une page, au format PDF.</p>
+      <a href="CV_Soulaimane_Abaid.pdf" target="_blank" rel="noopener">Ouvrir</a><a href="CV_Soulaimane_Abaid.pdf" download>Télécharger</a>
+    </div>
+    <div class="doc">
+      <h3>Lettre de motivation</h3>
+      <p>Candidature de stage, au format PDF.</p>
+      <a href="Lettre_de_motivation_Soulaimane_Abaid.pdf" target="_blank" rel="noopener">Ouvrir</a><a href="Lettre_de_motivation_Soulaimane_Abaid.pdf" download>Télécharger</a>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="contact">
+    <div><span>Courriel</span><a href="mailto:soulaimaneabaid655@gmail.com">soulaimaneabaid655@gmail.com</a></div>
+    <div><span>Téléphone</span><a href="tel:0781882946">07 81 88 29 46</a></div>
+    <div><span>Ville</span><b>92230 Gennevilliers</b></div>
+    <div><span>Centres d’intérêt</span><b>Sport, séries, sorties</b></div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Soulaïmane Abaid</div>
+</footer>
+</body>
+</html>
